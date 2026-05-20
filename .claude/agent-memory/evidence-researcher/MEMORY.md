@@ -1,0 +1,2 @@
+- [A-Stock Market Data Sources](reference_a_stock_sources.md) — Reliable sources for A-stock real-time data, date confusion risks, and scraping limitations
+- [Guodian Power (600795) Research Sources](reference_gd_power_sources.md) — Key data sources for GD Power: filings, analyst reports, Dadu River hydro timeline, coal/water data providers

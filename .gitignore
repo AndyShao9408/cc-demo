@@ -1,0 +1,13 @@
+# Claude Code
+.claude/.has_changes
+.claude/.verified
+.claude/scheduled_tasks.json
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
