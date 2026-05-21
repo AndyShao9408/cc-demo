@@ -37,6 +37,12 @@
       "skillPath": "skills/docx/SKILL.md",
       "computedHash": "150be87ff7b18f273ad07da303adb1cf2ca21cc3e76db7a2cf0373405178a278"
     },
+    "a-stock-data": {
+      "source": "local/cc-demo",
+      "sourceType": "custom",
+      "skillPath": ".agents/skills/a-stock-data/SKILL.md",
+      "computedHash": "3b229cbe1f6cfa865357494e5180c856857ed7281bd004b8ecf845f0fd78ddce"
+    },
     "find-skills": {
       "source": "vercel-labs/skills",
       "sourceType": "github",
